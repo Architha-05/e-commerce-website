@@ -1,30 +1,51 @@
-# Welcome to your EcomStore project
+# E-Commerce Website
 
-## Project info
+A modern, full-featured e-commerce platform built with robust technologies for fast development and seamless user experience.
 
-This is a professional e-commerce platform built with modern web technologies.
+---
 
-## How can I edit this code?
+## About
 
-There are several ways to edit your application:
+This project is a professional e-commerce platform offering features like product browsing, advanced filtering, shopping cart, authentication, and more—all powered by a modern tech stack.
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes.
+## Tech Stack
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- **Frontend**: React + TypeScript, Vite
+- **Styling**: Tailwind CSS
+- **UI Library**: shadcn-ui
+- **Backend / Database**: Supabase (inferred by presence of `supabase` folder)
+- **Linting & Formatting**: ESLint
+- **Config Tools**: Bun (suggested by `bun.lockb`)
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## Features
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+- Product listing and detailed views  
+- Search and filter functionality  
+- Shopping cart management  
+- User authentication and authorization via Supabase  
+- Responsive design with Tailwind CSS & shadcn-ui components
 
-# Step 3: Install the necessary dependencies.
-npm i
+---
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+## Getting Started
+
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com/Architha-05/e-commerce-website.git
+   cd e-commerce-website
+2. **Install dependencies**
+   npm install
+3. **Configure environment variables**
+4. **Run development server**
+   npm run dev
+
+**Environment Variables**
+
+Create a .env file in the project root and add the required configuration, such as:
+
+VITE_SUPABASE_URL=your_supabase_project_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
