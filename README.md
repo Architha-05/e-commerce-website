@@ -1,40 +1,35 @@
-# E-Commerce Website
+# 🛒 E-commerce Website
 
-A modern, full-featured e-commerce platform built with robust technologies for fast development and seamless user experience.
+A modern, full-stack **E-commerce platform** built with **React, Vite, TailwindCSS, React Query, and React Router**.  
+This project includes advanced filtering, cart management, authentication context, and a responsive UI.  
 
----
-
-## About
-
-This project is a professional e-commerce platform offering features like product browsing, advanced filtering, shopping cart, authentication, and more—all powered by a modern tech stack.
+🌍 **Live Demo:** [E-commerce Website](https://e-commerce-website-lvh8mzh7i-mukkapatiarchitha-4199s-projects.vercel.app/)
 
 ---
 
-## Tech Stack
-
-- **Frontend**: React + TypeScript, Vite
-- **Styling**: Tailwind CSS
-- **UI Library**: shadcn-ui
-- **Backend / Database**: Supabase (inferred by presence of `supabase` folder)
-- **Linting & Formatting**: ESLint
-- **Config Tools**: Bun (suggested by `bun.lockb`)
-
----
-
-## Features
-
-- Product listing and detailed views  
-- Search and filter functionality  
-- Shopping cart management  
-- User authentication and authorization via Supabase  
-- Responsive design with Tailwind CSS & shadcn-ui components
+## ✨ Features
+- 🛍️ Browse products with modern UI  
+- 🔎 Advanced filtering & search  
+- 🛒 Cart management with global context  
+- 🔐 Authentication system (AuthContext integrated)  
+- ⚡ Fast performance with React Query & Vite  
+- 📱 Fully responsive design  
 
 ---
 
-## Getting Started
+## 🛠️ Tech Stack
+- **Frontend:** React + Vite  
+- **UI Framework:** TailwindCSS + shadcn/ui  
+- **State Management:** React Context API (Auth, Cart)  
+- **Data Fetching:** React Query (@tanstack/react-query)  
+- **Routing:** React Router DOM  
+- **Deployment:** Vercel  
 
-1. **Clone the repo**
-   ```bash
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the repository
    git clone https://github.com/Architha-05/e-commerce-website.git
    cd e-commerce-website
 2. **Install dependencies**
